@@ -1,0 +1,33 @@
+{
+  "name": "DesignSystem",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "github_repo": {
+      "type": "string"
+    },
+    "github_token": {
+      "type": "string"
+    },
+    "branch": {
+      "type": "string",
+      "default": "main"
+    },
+    "components_path": {
+      "type": "string",
+      "default": "src/components"
+    },
+    "tokens_path": {
+      "type": "string",
+      "default": "src/tokens"
+    },
+    "canvas_state": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}
